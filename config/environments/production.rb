@@ -87,7 +87,7 @@ Rails.application.configure do
   
   config.cache_store = :memory_store
 config.active_job.queue_adapter = :async
-config.action_cable.adapter = "async"
+#config.action_cable.adapter = "async"
   
   config.hosts << /.*onrender\.com/
 end
